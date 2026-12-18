@@ -1,0 +1,21 @@
+# Backend / base de datos
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+python-dotenv
+
+# Google Drive
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# Descarga de micrografías (src/extract_data)
+requests
+beautifulsoup4
+
+# Explorador y panel estadístico (src/micrografias)
+pillow
+plotly

@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------
+# Secretos y credenciales (NUNCA subir)
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+credenciales/
+client_secret*.json
+token*.json
+
+# ---------------------------------------------------------------
+# Imágenes metalográficas: no se suben (pesan GB).
+# Sí se suben los .csv de metadatos y los enlace.txt de cada base.
+# ---------------------------------------------------------------
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.webp
+*.gif
+# Artículos/documentos de las bases de datos (derechos de autor)
+data/**/*.pdf
+# Archivos comprimidos y respaldos
+*.rar
+*.zip
+*.7z
+
+# Archivos generados
+panel_estadistico.html
+seleccion_micrografias.csv
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
